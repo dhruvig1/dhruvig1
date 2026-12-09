@@ -1,8 +1,8 @@
-# Dhruvi Gandhi 👋
+# Dhruvi Gandhi
 
 ### AI/ML Engineer · Data Engineer · Data Scientist
 
-**📍 Chicago, IL · open to NYC roles**
+**📍 Chicago, IL · open to NYC/CA/MA/Remote/US Based roles**
 
 - 🎓 **Current:** M.S. in Applied Data Science, University of Chicago (Dec 2026)
 - 💼 **Recent:** AI Engineer Intern at Wafra Inc., New York: RAG pipelines, document intelligence and OCR, MCP-based agents, Airflow orchestration, Microsoft Fabric lakehouse, Power BI for investment teams
