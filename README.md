@@ -40,6 +40,7 @@
 - **Methods:** Freddie Mac loan-level data joined with FRED macro series and CFPB complaints; delinquency modeling with macro stress scenarios on GCP
 - **Outputs:** early-warning risk scores and stress-test results
 - [Code](https://github.com/dhruvig1/ScalableSystems---MortgagesEarlyWarning)
+- [Streamlit](https://scalablesystems---mortgagesearlywarning-7selzvawr4hojizmvkg28m.streamlit.app/)
 
 [Multimodal Product-Support Chatbot](https://github.com/stephenjh/genai_final_group4) *(team project)*
 *A support assistant that handles both text and images.*
