@@ -47,3 +47,4 @@
 - **Methods:** open-source LLM (gpt-oss-20b via Groq), multimodal retrieval
 - **Outputs:** Streamlit app
 - [Code](https://github.com/stephenjh/genai_final_group4)
+- [Streamlit](https://genaifinalgroup4-cpsyxytkxhkeyevqcqegse.streamlit.app/)
